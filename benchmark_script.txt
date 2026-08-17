@@ -1,0 +1,23 @@
+BENCHMARK SCRIPT — read this aloud at a natural pace, pausing briefly
+between sentences. Takes about 2-3 minutes. Don't rush.
+
+Ground truth: 12 sentences total. 7 contain action items, 5 don't.
+(Marked below for your reference — don't read the [ACTION] / [not]
+labels out loud, obviously.)
+
+1. [ACTION] Okay, so first I need to email Sarah about the budget by Friday.
+2. [not] The weather's been really nice this week actually.
+3. [ACTION] We should also book the venue before next Monday.
+4. [not] I think the last meeting went pretty well overall.
+5. [ACTION] Can you double check the numbers before you submit the report?
+6. [not] That coffee shop downtown has really good pastries.
+7. [ACTION] I'll follow up with the vendor sometime this week.
+8. [not] I need coffee before this meeting, honestly.
+9. [ACTION] Someone needs to update the ticket status once it's done.
+10. [not] I was just thinking about that earlier today.
+11. [ACTION] Let's make sure the contract gets signed before Thursday.
+12. [ACTION] I'll get to the slides after lunch, don't worry about it.
+
+After reading, note how many [ACTION] items the pipeline actually
+flagged vs. the true count of 7, and check the extracted task/owner/
+deadline fields against what you actually said.

@@ -1,0 +1,18 @@
+# Environment
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Trained model weights (large, regenerable via train_detector.py)
+action_item_detector/
+
+# Benchmark output (regenerable, machine-specific)
+benchmark_log.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
